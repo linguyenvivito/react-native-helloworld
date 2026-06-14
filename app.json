@@ -8,7 +8,10 @@
     "scheme": "helloworld",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.yourcompany.helloworld",
+      "buildNumber": "1.0.0",
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
@@ -39,6 +42,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2ef8d74f-b42d-45d7-9c18-6de055a168eb"
+      }
     }
   }
 }
